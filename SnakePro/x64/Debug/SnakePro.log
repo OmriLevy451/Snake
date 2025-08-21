@@ -1,0 +1,8 @@
+﻿  gameconfig.cpp
+  general.cpp
+  point.cpp
+E:\DESKTOP SHORTCUTS\CODE- ARCHIVE\Archive\Codes\Snake_TRY\SnakePro\point.cpp(47,2): warning C4102: 'defult': unreferenced label
+  snake.cpp
+  snakeB.cpp
+  Generating Code...
+  SnakePro.vcxproj -> E:\DESKTOP SHORTCUTS\CODE- ARCHIVE\Archive\Codes\Snake_TRY\x64\Debug\SnakePro.exe
